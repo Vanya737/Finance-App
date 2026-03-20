@@ -158,6 +158,6 @@ def main(page: ft.Page):
     except pd.errors.EmptyDataError:
         print("Файл finances.csv пуст. Использую пустой DataFrame.")
     finally:
-        update_data()  # Обновляем графики и расчеты
+        update_data()  #Обновляем графики и расчеты
 
 ft.app(target=main)
